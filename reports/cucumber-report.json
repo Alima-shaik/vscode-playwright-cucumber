@@ -1,0 +1,150 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "homepage_search;validate-google-search-is-working",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "validate google search is working",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "browser is open",
+            "match": {
+              "location": "tests/steps/homepage.step.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 374434950
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user is on google search page",
+            "match": {
+              "location": "tests/steps/homepage.step.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 266611161
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters a text in search box",
+            "match": {
+              "location": "tests/steps/homepage.step.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 553801510
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "homepage_search",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "homepage_search",
+    "tags": [],
+    "uri": "tests/features/homepage.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "test-login-functionality;check-login-in-successfull-with",
+        "keyword": "Scenario Outline",
+        "line": 11,
+        "name": "check login in successfull with",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "chrome browser is open",
+            "match": {
+              "location": "tests/steps/saucedemo.step.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 358649254
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 4,
+            "name": "user is on login Page",
+            "match": {
+              "location": "tests/steps/saucedemo.step.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 259301282
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enters standard_user and secret_sauce",
+            "match": {
+              "location": "tests/steps/saucedemo.step.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 42934618
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user clicks on login",
+            "match": {
+              "location": "tests/steps/saucedemo.step.js:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 107050306
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "user is navigated to home page",
+            "match": {
+              "location": "tests/steps/saucedemo.step.js:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 96962896
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "test-login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "test login functionality",
+    "tags": [],
+    "uri": "tests/features/saucedemo.feature"
+  }
+]

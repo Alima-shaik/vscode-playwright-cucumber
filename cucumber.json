@@ -1,0 +1,21 @@
+{
+  "default": {
+    "require": [
+      "tests/steps/**/*.js"
+    ],
+    "format": [
+      "progress",
+      "json:reports/cucumber-report.json",
+      "html:reports/cucumber-report.html"
+    ],
+    "paths": [
+      "tests/**/*.feature"
+    ],
+    "publishQuiet": true,
+    "worldParameters": {
+      "browser": "chromium",
+      "headless": false,
+      "baseUrl": "https://www.google.com"
+    }
+  }
+}
