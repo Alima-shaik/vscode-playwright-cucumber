@@ -19,7 +19,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 374434950
+              "duration": 387329889
             }
           },
           {
@@ -32,7 +32,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 266611161
+              "duration": 285481226
             }
           },
           {
@@ -45,7 +45,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 553801510
+              "duration": 531158477
             }
           }
         ],
@@ -80,7 +80,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 358649254
+              "duration": 371099188
             }
           },
           {
@@ -93,7 +93,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 259301282
+              "duration": 260583529
             }
           },
           {
@@ -106,7 +106,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 42934618
+              "duration": 80372841
             }
           },
           {
@@ -119,7 +119,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 107050306
+              "duration": 102600687
             }
           },
           {
@@ -132,7 +132,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 96962896
+              "duration": 99095536
             }
           }
         ],
